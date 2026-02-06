@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
-import TalhaNisarPic4 from "../Assets/TalhaNisarPic4.jpeg";
-import TalhaNisarPic2 from "../Assets/TalhaNisarPic2.jpeg";
-import TalhaNisarPic3 from "../Assets/TalhaNisarPic3.jpeg";
+import TalhaNisarPic4 from "../assets/TalhaNisarPic4.jpeg";
+import TalhaNisarPic2 from "../assets/TalhaNisarPic2.jpeg";
+import TalhaNisarPic3 from "../assets/TalhaNisarPic3.jpeg";
 
 const LandingPage = () => {
   const mainRef = useRef(null);
