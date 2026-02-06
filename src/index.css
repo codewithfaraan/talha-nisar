@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: neue1;
+    src: url(./fonts/NeueMontreal-Regular.woff);
+}
+
+@font-face {
+    font-family: neue2;
+    src: url(./fonts/NeueMontreal-Regular.woff2);
+}
+
+@font-face {
+    font-family: founder1;
+    src: url(./fonts/FoundersGrotesk-Semibold.woff);
+}
+
+@font-face {
+    font-family: founder2;
+    src: url(./fonts/FoundersGrotesk-Semibold.woff2);
+}
+
+@font-face {
+    font-family: icomooni;
+    src: url(./fonts/icomoon.woff);
+}
+
+
+body::-webkit-scrollbar {
+  background-color: #000;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #555;
+}
