@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import TalhaNisarPic1 from '../Assets/TalhaNisarPic1.jpeg';
+import TalhaNisarPic1 from '../assets/TalhaNisarPic1.jpeg';
 
 function About() {
   const [showMore, setShowMore] = useState(false);
