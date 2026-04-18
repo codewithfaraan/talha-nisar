@@ -32,7 +32,7 @@ const ContactUs = () => {
         ref={formRef}
         onSubmit={handleSubmit}
         autoComplete="off"
-        className="w-[80vw] h-[70vh] bg-[#222] p-8 rounded-xl shadow-xl
+        className="w-[40vw] h-[70vh] bg-[#222] p-8 rounded-xl shadow-xl
                    animate-slideUp flex flex-col gap-10"
       >
         <h2 className="text-2xl font-semibold text-center text-white">
